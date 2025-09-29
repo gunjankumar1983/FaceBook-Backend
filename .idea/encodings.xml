@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/DataMS/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/FriendMS/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/GatewayMS/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/PostsMS/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/RequestMS/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Facebook-Backend-main/UserMS/UserMS/src/main/java" charset="UTF-8" />
+  </component>
+</project>
